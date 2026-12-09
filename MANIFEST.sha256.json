@@ -107,6 +107,7 @@
  "revision_analyses/R2_Q1_RESULTS.json": "cb49b213404acdd403d6257ae6823a62c0ed7a8cb6dc570faeaa2e8e6572bfde",
  "revision_analyses/R2_component_split.json": "23cbd0f3cab427684c6677e245940aa0c16b1698bb4b448c5ffd6a9964bd75c2",
  "revision_analyses/R2_leela.json": "f0b9ecfbc10b74f95c128005d6b13036a9a177f7bac3d01b32f732144c2a5641",
+ "revision_analyses/R2_temporal.json": "7cde2470a70fedd9bdbc77ab151d35002d6d5793246afc3dd63e744a734afb66",
  "revision_analyses/models/sf+maia2_seed0.pt": "afe4844b416819b0c7f7a60d7823da3291fcc7436731440e1eadff89e8fe5bbc",
  "revision_analyses/models/sf+maia2_seed1.pt": "468c0b35a2d8cd46e26a68e6e174240766ae920b475c7cc0a324debbc26c2cc2",
  "revision_analyses/models/sf+maia2_seed2.pt": "53b2a5eff2779524ec2e1aa0d95b3555fb4841d13230cbb830bb6a012771b7ea",
