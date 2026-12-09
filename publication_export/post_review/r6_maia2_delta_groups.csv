@@ -1,0 +1,4 @@
+group,n,sf_rank_median,frac_engine_top1,cpl_median,ambiguity_median,sharpness_median,maia2_prob_median,maia3_prob_median,elo_median
+rescued_by_maia2,129,1.0,0.6512,0.0,3.0,0.237923,0.0445,0.049519,1725.0
+missed_by_both,243,1.0,0.679,0.0,4.0,0.753857,0.2249,0.223101,1805.0
+newly_false_flagged,73,1.0,0.6164,0.0,4.0,0.158371,0.0481,0.08566,1811.0

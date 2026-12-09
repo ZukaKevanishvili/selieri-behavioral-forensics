@@ -1,0 +1,313 @@
+{
+  "description": "Frozen aggregate AUCs for the three-arm shortcut diagnostic. Per-ply predictions were NOT retained.",
+  "stacks": {
+    "clean": {
+      "synth_clean_vs_centaur": {
+        "auc_mean": 0.9820570072214512,
+        "auc_sd": 0.00394314381638944,
+        "auc_all": [
+          0.9873876048518496,
+          0.9779735682819384,
+          0.9808098485305654
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 300
+      },
+      "matched_vs_real_domain": {
+        "auc_mean": 0.9690263842437755,
+        "auc_sd": 0.0005810663608736704,
+        "auc_all": [
+          0.968246005202527,
+          0.9696395392047565,
+          0.9691936083240431
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 2271,
+        "n_test": 479
+      },
+      "real_to_real": {
+        "auc_mean": 0.9709297398084583,
+        "auc_sd": 0.0005716898704649116,
+        "auc_all": [
+          0.9701245868293924,
+          0.9712687515891176,
+          0.971395881006865
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1431,
+        "n_test": 297
+      },
+      "synth_to_real": {
+        "auc_mean": 0.9023222306975168,
+        "auc_sd": 0.001740275379132265,
+        "auc_all": [
+          0.9001398423595219,
+          0.9024281718789728,
+          0.9043986778540555
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 297
+      },
+      "hybrid_to_real": {
+        "auc_mean": 0.7660394948724468,
+        "auc_sd": 0.028547859908820594,
+        "auc_all": [
+          0.7805110602593441,
+          0.7914441901856089,
+          0.7261632341723875
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 297
+      },
+      "synth_to_validation": {
+        "auc_mean": 0.5557673686758654,
+        "auc_sd": 0.01601043745173011,
+        "auc_all": [
+          0.5344952795933189,
+          0.5596859114015976,
+          0.5731209150326797
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 298
+      },
+      "hybrid_to_validation": {
+        "auc_mean": 0.6405228758169934,
+        "auc_sd": 0.017966557413720274,
+        "auc_all": [
+          0.6195079883805374,
+          0.6386619462599854,
+          0.6633986928104575
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 298
+      }
+    },
+    "sf+maia1": {
+      "synth_clean_vs_centaur": {
+        "auc_mean": 0.9883129161386357,
+        "auc_sd": 0.0044033110950755785,
+        "auc_all": [
+          0.9834047432261179,
+          0.9874479512401182,
+          0.9940860539496711
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 300
+      },
+      "matched_vs_real_domain": {
+        "auc_mean": 0.9752879970271277,
+        "auc_sd": 0.00015983510343817606,
+        "auc_all": [
+          0.9754738015607581,
+          0.9750836120401338,
+          0.9753065774804905
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 2271,
+        "n_test": 479
+      },
+      "real_to_real": {
+        "auc_mean": 0.9654631748453258,
+        "auc_sd": 0.0027178817285256067,
+        "auc_all": [
+          0.961670480549199,
+          0.9668192219679633,
+          0.9678998220188152
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1431,
+        "n_test": 297
+      },
+      "synth_to_real": {
+        "auc_mean": 0.6848673616408171,
+        "auc_sd": 0.023890034743086354,
+        "auc_all": [
+          0.6514747012458684,
+          0.6971141622171371,
+          0.7060132214594457
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 297
+      },
+      "hybrid_to_real": {
+        "auc_mean": 0.7638359182981608,
+        "auc_sd": 0.033641551693971594,
+        "auc_all": [
+          0.716342486651411,
+          0.7851512840071192,
+          0.7900139842359521
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 297
+      },
+      "synth_to_validation": {
+        "auc_mean": 0.5663655894456548,
+        "auc_sd": 0.017654817347013827,
+        "auc_all": [
+          0.5731436092955701,
+          0.5421659404502542,
+          0.5837872185911401
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 298
+      },
+      "hybrid_to_validation": {
+        "auc_mean": 0.6233584483175986,
+        "auc_sd": 0.0029955471854278357,
+        "auc_all": [
+          0.6254538852578068,
+          0.6254992737835875,
+          0.6191221859114016
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 298
+      }
+    },
+    "clean+maia1": {
+      "synth_clean_vs_centaur": {
+        "auc_mean": 0.9867439100436505,
+        "auc_sd": 0.0021948910473243563,
+        "auc_all": [
+          0.986603101804357,
+          0.9894997284412528,
+          0.9841288998853418
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 300
+      },
+      "matched_vs_real_domain": {
+        "auc_mean": 0.9838473925430447,
+        "auc_sd": 0.0013486161294554305,
+        "auc_all": [
+          0.9855815681902638,
+          0.9822928279450018,
+          0.9836677814938685
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 2271,
+        "n_test": 479
+      },
+      "real_to_real": {
+        "auc_mean": 0.9599118569370285,
+        "auc_sd": 0.005075721497520112,
+        "auc_all": [
+          0.9666285278413425,
+          0.958746503941012,
+          0.9543605390287313
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1431,
+        "n_test": 297
+      },
+      "synth_to_real": {
+        "auc_mean": 0.669802525637766,
+        "auc_sd": 0.036580052527911924,
+        "auc_all": [
+          0.7011187388761759,
+          0.6898042206966692,
+          0.6184846173404526
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 297
+      },
+      "hybrid_to_real": {
+        "auc_mean": 0.7352212051868804,
+        "auc_sd": 0.02402153156152182,
+        "auc_all": [
+          0.7061403508771931,
+          0.7649694889397407,
+          0.7345537757437071
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 297
+      },
+      "synth_to_validation": {
+        "auc_mean": 0.5718424715565239,
+        "auc_sd": 0.01267416282135257,
+        "auc_all": [
+          0.5844680464778504,
+          0.5545116194625999,
+          0.5765477487291213
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 298
+      },
+      "hybrid_to_validation": {
+        "auc_mean": 0.6179950375211812,
+        "auc_sd": 0.0034332318808047617,
+        "auc_all": [
+          0.6200980392156863,
+          0.6131535947712418,
+          0.6207334785766159
+        ],
+        "n_seeds": 3,
+        "fpr_at_90": NaN,
+        "n_train": 1400,
+        "n_test": 298
+      }
+    }
+  },
+  "leaking_columns": [
+    "maia1100_prob",
+    "maia1200_prob",
+    "maia1300_prob",
+    "maia1400_prob",
+    "maia1500_prob",
+    "maia1600_prob",
+    "maia1700_prob",
+    "maia1800_prob",
+    "maia1900_prob",
+    "maia1100_rank",
+    "maia1200_rank",
+    "maia1300_rank",
+    "maia1400_rank",
+    "maia1500_rank",
+    "maia1600_rank",
+    "maia1700_rank",
+    "maia1800_rank",
+    "maia1900_rank",
+    "maia_move_rating",
+    "maia_argmax_level",
+    "maia_max_prob",
+    "maia_entropy",
+    "maia_prob_slope",
+    "maia_monotonicity",
+    "maia_slope_norm",
+    "maia_rating_gap"
+  ],
+  "n_leaking_columns": 26
+}

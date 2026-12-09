@@ -1,0 +1,9 @@
+stack,error_class,n,sf_rank_median,frac_engine_top1,sf_cpl_median,ambiguity_median,sharpness_median,maia2_prob_median,maia3_prob_median,ply_median,elo_median
+stockfish_all_depths,true_positive,125,1.0,0.904,0.0,2.0,0.0778,0.1382,0.15637,15.0,1558.0
+stockfish_all_depths,false_positive,101,1.0,0.8515,0.0,2.0,0.1081,0.5537,0.5483,16.0,1735.0
+stockfish_all_depths,false_negative,372,1.0,0.6694,0.0,4.0,0.7539,0.12695,0.14791,17.0,1785.0
+stockfish_all_depths,true_negative,10097,2.0,0.4173,4.0,4.0,0.0954,0.3115,0.34885,18.0,1836.0
+stockfish_all_depths_plus_maia2,true_positive,221,1.0,0.7557,0.0,2.0,0.1081,0.0535,0.07004,16.0,1576.0
+stockfish_all_depths_plus_maia2,false_positive,101,1.0,0.6733,0.0,3.0,0.1442,0.0784,0.12011,17.0,1772.0
+stockfish_all_depths_plus_maia2,false_negative,276,1.0,0.7065,0.0,4.0,0.7539,0.25005,0.24432,17.0,1785.0
+stockfish_all_depths_plus_maia2,true_negative,10097,2.0,0.419,4.0,4.0,0.0954,0.3181,0.35518,18.0,1836.0

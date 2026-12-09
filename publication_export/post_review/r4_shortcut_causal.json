@@ -1,0 +1,218 @@
+{
+  "n_leaking_removed": 26,
+  "maia1_columns_retained": [
+    "maia1100_top1",
+    "maia1200_top1",
+    "maia1300_top1",
+    "maia1400_top1",
+    "maia1500_top1",
+    "maia1600_top1",
+    "maia1700_top1",
+    "maia1800_top1",
+    "maia1900_top1"
+  ],
+  "aggregations": {
+    "move_level": {
+      "clean": {
+        "name": "clean",
+        "point": 0.938021737011597,
+        "ci_lo": 0.9235329081543351,
+        "ci_hi": 0.9513021155280627,
+        "null": 0.5,
+        "p": 0.0,
+        "boot_mean": 0.9380140844728719,
+        "n_reps": 2000,
+        "n_usable": 2000,
+        "n_degenerate": 0,
+        "usable_frac": 1.0,
+        "n_units": 10695,
+        "n_positive": 497,
+        "n_cols": 106
+      },
+      "clean+maia1_all": {
+        "name": "clean+maia1_all",
+        "point": 0.912683198622999,
+        "ci_lo": 0.8984920574778263,
+        "ci_hi": 0.9258598798361674,
+        "null": 0.5,
+        "p": 0.0,
+        "boot_mean": 0.9126736903828738,
+        "n_reps": 2000,
+        "n_usable": 2000,
+        "n_degenerate": 0,
+        "usable_frac": 1.0,
+        "n_units": 10695,
+        "n_positive": 497,
+        "n_cols": 141
+      },
+      "clean+maia1_nonleaking": {
+        "name": "clean+maia1_nonleaking",
+        "point": 0.9277449359818453,
+        "ci_lo": 0.909859708415729,
+        "ci_hi": 0.943328781122886,
+        "null": 0.5,
+        "p": 0.0,
+        "boot_mean": 0.9277183918232824,
+        "n_reps": 2000,
+        "n_usable": 2000,
+        "n_degenerate": 0,
+        "usable_frac": 1.0,
+        "n_units": 10695,
+        "n_positive": 497,
+        "n_cols": 115
+      },
+      "paired": {
+        "clean+maia1_all - clean": {
+          "name": "clean+maia1_all - clean",
+          "point": -0.02533853838859801,
+          "ci_lo": -0.032640266182825055,
+          "ci_hi": -0.017350004528146477,
+          "null": 0.0,
+          "p": 0.0,
+          "boot_mean": -0.0252651029368146,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "clean+maia1_nonleaking - clean": {
+          "name": "clean+maia1_nonleaking - clean",
+          "point": -0.010276801029751703,
+          "ci_lo": -0.015884377726885,
+          "ci_hi": -0.005339249169958478,
+          "null": 0.0,
+          "p": 0.0,
+          "boot_mean": -0.010230195860480724,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "clean+maia1_nonleaking - clean+maia1_all": {
+          "name": "clean+maia1_nonleaking - clean+maia1_all",
+          "point": 0.015061737358846305,
+          "ci_lo": 0.0065679563670826835,
+          "ci_hi": 0.022746429596200865,
+          "null": 0.0,
+          "p": 0.0,
+          "boot_mean": 0.015034907076333877,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        }
+      },
+      "recovery": {
+        "collapse": -0.02533853838859801,
+        "after_removal": -0.010276801029751703,
+        "recovered": 0.015061737358846305,
+        "recovered_fraction": 0.5944201329948802
+      }
+    },
+    "example_level": {
+      "clean": {
+        "name": "clean",
+        "point": 0.9181922196796339,
+        "ci_lo": 0.8812635365166367,
+        "ci_hi": 0.9493070038965044,
+        "null": 0.5,
+        "p": 0.0,
+        "boot_mean": 0.9176426283621247,
+        "n_reps": 2000,
+        "n_usable": 2000,
+        "n_degenerate": 0,
+        "usable_frac": 1.0,
+        "n_units": 297,
+        "n_positive": 69,
+        "n_cols": 106
+      },
+      "clean+maia1_all": {
+        "name": "clean+maia1_all",
+        "point": 0.7483473175692855,
+        "ci_lo": 0.6908556311960208,
+        "ci_hi": 0.8049383942766294,
+        "null": 0.5,
+        "p": 0.0,
+        "boot_mean": 0.7486863477399424,
+        "n_reps": 2000,
+        "n_usable": 2000,
+        "n_degenerate": 0,
+        "usable_frac": 1.0,
+        "n_units": 297,
+        "n_positive": 69,
+        "n_cols": 141
+      },
+      "clean+maia1_nonleaking": {
+        "name": "clean+maia1_nonleaking",
+        "point": 0.9147597254004576,
+        "ci_lo": 0.8742926033046173,
+        "ci_hi": 0.9481579491596352,
+        "null": 0.5,
+        "p": 0.0,
+        "boot_mean": 0.9143452041759904,
+        "n_reps": 2000,
+        "n_usable": 2000,
+        "n_degenerate": 0,
+        "usable_frac": 1.0,
+        "n_units": 297,
+        "n_positive": 69,
+        "n_cols": 115
+      },
+      "paired": {
+        "clean+maia1_all - clean": {
+          "name": "clean+maia1_all - clean",
+          "point": -0.16984490211034842,
+          "ci_lo": -0.2316187859652729,
+          "ci_hi": -0.10732658170306582,
+          "null": 0.0,
+          "p": 0.0,
+          "boot_mean": -0.1698657179059216,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "clean+maia1_nonleaking - clean": {
+          "name": "clean+maia1_nonleaking - clean",
+          "point": -0.003432494279176357,
+          "ci_lo": -0.023513841130692537,
+          "ci_hi": 0.016372072756301124,
+          "null": 0.0,
+          "p": 0.723,
+          "boot_mean": -0.0035225056881600203,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "clean+maia1_nonleaking - clean+maia1_all": {
+          "name": "clean+maia1_nonleaking - clean+maia1_all",
+          "point": 0.16641240783117206,
+          "ci_lo": 0.10620019061105192,
+          "ci_hi": 0.22794545132382568,
+          "null": 0.0,
+          "p": 0.0,
+          "boot_mean": 0.16634321221776155,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        }
+      },
+      "recovery": {
+        "collapse": -0.16984490211034842,
+        "after_removal": -0.003432494279176357,
+        "recovered": 0.16641240783117206,
+        "recovered_fraction": 0.9797904191616758
+      }
+    }
+  },
+  "frozen_reference": {
+    "example_level_clean": 0.9023,
+    "example_level_sf_maia1": 0.6849,
+    "example_level_clean_maia1": 0.6698,
+    "note": "from RESULTS_clean_v2.json (rerun_clean.py), seed-averaged, example-level"
+  },
+  "kind": "frozen aggregate",
+  "clustering_unit": "player"
+}

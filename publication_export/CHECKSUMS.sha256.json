@@ -1,0 +1,14 @@
+{
+  "q1_per_ply_predictions.csv": "4a2414faead96f6bf038236e5060bcf44ece71cb3082a0e7940212c8167bd904",
+  "q1_auc_crosscheck.json": "fbf5c3a1e0b927adb98708de6f442b3f9682c13b2e9813ad4624d6f8d77e76f4",
+  "q2_transfer_by_band_aggregates.json": "c0e4dcbbf4d6ea6ed18bfe242751ad7276a193a1f86ab5146604cd1b23c3ca1d",
+  "q2_attribution_aggregates.json": "440d25ee099d0ff86d8d1e1b84e1032616ccc702e8271ec6793fe8782a63914f",
+  "maia1_degenerate_value_rates.csv": "f15c8028c97f4a5fb73e1bf86dc0197949b730878d195ce6ddd7928a043d0a58",
+  "maia1_shortcut_aggregates.json": "c2dd7a0b6bbb366907456f9fc5ec6edfb187c92df49276890f0512995e7e596b",
+  "sanctioned_validation_structure.csv": "b8bf544325cf0dde278404a059822a6cda18a862c90e3a2bfd4fe3f89cf612da",
+  "sanctioned_validation_aggregates.json": "cec57d9bf444b1df5306ab236c9b5cac55586cdddc0557939a459beb70cfbdc6",
+  "conjunction_inputs_real_arm.csv": "efe7dc9ddae21dc15f618b2078488917eb45131af834dd5e40b91874d9bdf7f5",
+  "conjunction_aggregates.json": "dd8b7aacc89da5427e5cb474823b1e9dfe02b989cdb1564813d6a961df5a4d2d",
+  "ablation_aggregates.json": "0ba3523804ee1005fe827239a77ef5d565dfda8629e925dd6f8e93935fb07c23",
+  "q1_q3_aggregates.json": "4b3c05e051cccdb848a256631b013ff94dbf80504b797fbd7ed893892f202920"
+}

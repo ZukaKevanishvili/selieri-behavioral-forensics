@@ -1,0 +1,64 @@
+{
+  "kind": "frozen aggregate + saved predictions",
+  "note": "per-ply models have NO sequence context; magnitudes are not comparable to the BiLSTM, only direction and significance",
+  "models": {
+    "hist_gradient_boosting": {
+      "sf": {
+        "point": 0.7931816235715924,
+        "ci_lo": 0.7676663483763054,
+        "ci_hi": 0.8182117940910276,
+        "p": 0.0,
+        "null": 0.5
+      },
+      "sf+maia2": {
+        "point": 0.8881234060570524,
+        "ci_lo": 0.8742574087614964,
+        "ci_hi": 0.9015843057380782,
+        "p": 0.0,
+        "null": 0.5
+      }
+    },
+    "mlp": {
+      "sf": {
+        "point": 0.7229503713790884,
+        "ci_lo": 0.696460230814028,
+        "ci_hi": 0.7497805455551504,
+        "p": 0.0,
+        "null": 0.5
+      },
+      "sf+maia2": {
+        "point": 0.8652083120413007,
+        "ci_lo": 0.8489479414250655,
+        "ci_hi": 0.8808768203519951,
+        "p": 0.0,
+        "null": 0.5
+      }
+    }
+  },
+  "paired_delta": {
+    "hist_gradient_boosting": {
+      "point": 0.09494178248546004,
+      "ci_lo": 0.07436756372148065,
+      "ci_hi": 0.11668341625999554,
+      "p": 0.0,
+      "null": 0.0
+    },
+    "mlp": {
+      "point": 0.1422579406622123,
+      "ci_lo": 0.1188858315051703,
+      "ci_hi": 0.16604505645832893,
+      "p": 0.0,
+      "null": 0.0
+    }
+  },
+  "bilstm_reference": {
+    "point": 0.0155,
+    "ci_lo": 0.0064,
+    "ci_hi": 0.026,
+    "p": 0.001,
+    "source": "FINAL_RESULTS.json q1_q3.q1_delta_vs_sf"
+  },
+  "clustering_unit": "player",
+  "n_plies": 10695,
+  "n_clusters": 200
+}

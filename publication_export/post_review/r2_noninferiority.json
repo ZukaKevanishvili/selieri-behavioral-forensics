@@ -1,0 +1,23 @@
+{
+  "kind": "frozen aggregate",
+  "predefined_margin": 0.01,
+  "margin_rationale": "smaller than every effect the study calls meaningful (sharpness +0.0123, Maia-3 +0.0132, Maia-2 +0.0155); fixed before the test was computed, but AFTER the original study \u2014 a predefined margin in a post-hoc analysis, not a pre-registered one",
+  "n_in_support_plies": 6151,
+  "clustering_unit": "player",
+  "scopes": {
+    "in_support": {
+      "point": -0.0021638722977316283,
+      "ci_lo": -0.008974922256916363,
+      "ci_hi": 0.0047940313076316144,
+      "p": 0.5345,
+      "null": 0.0
+    },
+    "all_bands": {
+      "point": -0.02281841667774831,
+      "ci_lo": -0.033364508365452884,
+      "ci_hi": -0.01407174287540505,
+      "p": 0.0,
+      "null": 0.0
+    }
+  }
+}

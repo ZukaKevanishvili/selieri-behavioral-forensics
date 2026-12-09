@@ -1,0 +1,1904 @@
+{
+  "thresholds": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "headline_threshold": 0.1,
+  "bands": [
+    "1000-1300",
+    "1300-1600",
+    "1600-1900",
+    "1900-2200",
+    "2200-2600"
+  ],
+  "maia2": {
+    "0.05": {
+      "pooled": {
+        "p_inj": {
+          "name": "p_inj@pooled",
+          "point": 0.19242068155111633,
+          "ci_lo": 0.17780161712496145,
+          "ci_hi": 0.20732132230370298,
+          "p": 0.0,
+          "boot_mean": 0.19247062919167365,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@pooled",
+          "point": 0.024418981413296414,
+          "ci_lo": 0.0231262163764999,
+          "ci_hi": 0.025780350739988012,
+          "p": 0.0,
+          "boot_mean": 0.024427111439092316,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@pooled",
+          "point": 7.879963471627079,
+          "ci_lo": 7.191913983480172,
+          "ci_hi": 8.600294017455353,
+          "p": 0.0,
+          "boot_mean": 7.881630613336089,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@pooled",
+          "point": 9.521976342013675,
+          "ci_lo": 8.588102900605808,
+          "ci_hi": 10.522633079594076,
+          "p": 0.0,
+          "boot_mean": 9.53044673100306,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 71302,
+        "n_injected": 3404
+      },
+      "1000-1300": {
+        "p_inj": {
+          "name": "p_inj@1000-1300",
+          "point": 0.1568627450980392,
+          "ci_lo": 0.12618000956582956,
+          "ci_hi": 0.18831293132594817,
+          "p": 0.0,
+          "boot_mean": 0.15683800368844333,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1000-1300",
+          "point": 0.014512729041673424,
+          "ci_lo": 0.012624996130693036,
+          "ci_hi": 0.01634254349766317,
+          "p": 0.0,
+          "boot_mean": 0.014481833544177487,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1000-1300",
+          "point": 10.808631832621316,
+          "ci_lo": 8.6180977726563,
+          "ci_hi": 13.514074176298077,
+          "p": 0.0,
+          "boot_mean": 10.870934053120244,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1000-1300",
+          "point": 12.648079139502292,
+          "ci_lo": 9.746329357088529,
+          "ci_hi": 16.22371623069875,
+          "p": 0.0,
+          "boot_mean": 12.74578051448968,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12997,
+        "n_injected": 663
+      },
+      "1300-1600": {
+        "p_inj": {
+          "name": "p_inj@1300-1600",
+          "point": 0.180623973727422,
+          "ci_lo": 0.15,
+          "ci_hi": 0.21429189322787934,
+          "p": 0.0,
+          "boot_mean": 0.18141765300511709,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1300-1600",
+          "point": 0.01734860883797054,
+          "ci_lo": 0.015348048247853028,
+          "ci_hi": 0.019465790311461034,
+          "p": 0.0,
+          "boot_mean": 0.01735109015463365,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1300-1600",
+          "point": 10.411438485608947,
+          "ci_lo": 8.296061601223988,
+          "ci_hi": 12.764409855588214,
+          "p": 0.0,
+          "boot_mean": 10.415135976398146,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1300-1600",
+          "point": 12.501341341341341,
+          "ci_lo": 9.683383806897027,
+          "ci_hi": 15.881780140103043,
+          "p": 0.0,
+          "boot_mean": 12.57896491598526,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12829,
+        "n_injected": 609
+      },
+      "1600-1900": {
+        "p_inj": {
+          "name": "p_inj@1600-1900",
+          "point": 0.20508982035928144,
+          "ci_lo": 0.17549035220426254,
+          "ci_hi": 0.2340129996044912,
+          "p": 0.0,
+          "boot_mean": 0.20477195820052918,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1600-1900",
+          "point": 0.019690688775510203,
+          "ci_lo": 0.017421269587403133,
+          "ci_hi": 0.02192927911244256,
+          "p": 0.0,
+          "boot_mean": 0.019668083121623933,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1600-1900",
+          "point": 10.41557371087784,
+          "ci_lo": 8.532144091730222,
+          "ci_hi": 12.653413578772863,
+          "p": 0.0,
+          "boot_mean": 10.48881750733482,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1600-1900",
+          "point": 12.85408173931222,
+          "ci_lo": 10.248300338001517,
+          "ci_hi": 16.185590254383754,
+          "p": 0.0,
+          "boot_mean": 12.934878847698476,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 13212,
+        "n_injected": 668
+      },
+      "1900-2200": {
+        "p_inj": {
+          "name": "p_inj@1900-2200",
+          "point": 0.19546247818499127,
+          "ci_lo": 0.15730972113388142,
+          "ci_hi": 0.2376892379569039,
+          "p": 0.0,
+          "boot_mean": 0.1957644821809544,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1900-2200",
+          "point": 0.027820316488004083,
+          "ci_lo": 0.024670983057262445,
+          "ci_hi": 0.03102026180525257,
+          "p": 0.0,
+          "boot_mean": 0.027782784454454094,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1900-2200",
+          "point": 7.025889812190787,
+          "ci_lo": 5.644752646878355,
+          "ci_hi": 8.65743332487625,
+          "p": 0.0,
+          "boot_mean": 7.06676313463751,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1900-2200",
+          "point": 8.505909207446676,
+          "ci_lo": 6.415109995191514,
+          "ci_hi": 11.001779397520858,
+          "p": 0.0,
+          "boot_mean": 8.58167524060786,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12327,
+        "n_injected": 573
+      },
+      "2200-2600": {
+        "p_inj": {
+          "name": "p_inj@2200-2600",
+          "point": 0.21548821548821548,
+          "ci_lo": 0.186218455854383,
+          "ci_hi": 0.2463448986602542,
+          "p": 0.0,
+          "boot_mean": 0.21550287598171405,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@2200-2600",
+          "point": 0.03638559277538591,
+          "ci_lo": 0.03335144386245447,
+          "ci_hi": 0.03945328189453973,
+          "p": 0.0,
+          "boot_mean": 0.03635176507925165,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@2200-2600",
+          "point": 5.922350003158083,
+          "ci_lo": 5.073861252343162,
+          "ci_hi": 6.819935324960683,
+          "p": 0.0,
+          "boot_mean": 5.934221097815177,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@2200-2600",
+          "point": 7.283086126510181,
+          "ci_lo": 6.039817349533164,
+          "ci_hi": 8.635683877372818,
+          "p": 0.0,
+          "boot_mean": 7.289454152462547,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 19937,
+        "n_injected": 891
+      }
+    },
+    "0.1": {
+      "pooled": {
+        "p_inj": {
+          "name": "p_inj@pooled",
+          "point": 0.2902467685076381,
+          "ci_lo": 0.27318456955615134,
+          "ci_hi": 0.30747125152243737,
+          "p": 0.0,
+          "boot_mean": 0.2902026582219503,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@pooled",
+          "point": 0.0430498689210286,
+          "ci_lo": 0.0411919693029551,
+          "ci_hi": 0.04508885524855564,
+          "p": 0.0,
+          "boot_mean": 0.04306920658521842,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@pooled",
+          "point": 6.742105743459327,
+          "ci_lo": 6.273249906119932,
+          "ci_hi": 7.21819065351116,
+          "p": 0.0,
+          "boot_mean": 6.7369901576353275,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@pooled",
+          "point": 9.091518068283118,
+          "ci_lo": 8.277286105297069,
+          "ci_hi": 9.938139586444597,
+          "p": 0.0,
+          "boot_mean": 9.112012883639057,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 71302,
+        "n_injected": 3404
+      },
+      "1000-1300": {
+        "p_inj": {
+          "name": "p_inj@1000-1300",
+          "point": 0.2368024132730015,
+          "ci_lo": 0.20097173720191785,
+          "ci_hi": 0.2715073102808076,
+          "p": 0.0,
+          "boot_mean": 0.23705363969877905,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1000-1300",
+          "point": 0.028620074590562674,
+          "ci_lo": 0.02607896308431778,
+          "ci_hi": 0.0312413553951187,
+          "p": 0.0,
+          "boot_mean": 0.028623502861685374,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1000-1300",
+          "point": 8.27399706886459,
+          "ci_lo": 6.942499928663934,
+          "ci_hi": 9.757028653927321,
+          "p": 0.0,
+          "boot_mean": 8.295777505550475,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1000-1300",
+          "point": 10.539569751644464,
+          "ci_lo": 8.493222810590899,
+          "ci_hi": 13.045066744344842,
+          "p": 0.0,
+          "boot_mean": 10.641447790215084,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12997,
+        "n_injected": 663
+      },
+      "1300-1600": {
+        "p_inj": {
+          "name": "p_inj@1300-1600",
+          "point": 0.2824302134646962,
+          "ci_lo": 0.24518494897959184,
+          "ci_hi": 0.32115419708029197,
+          "p": 0.0,
+          "boot_mean": 0.2831634760687723,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1300-1600",
+          "point": 0.03126022913256956,
+          "ci_lo": 0.028398707358899773,
+          "ci_hi": 0.0342396451296758,
+          "p": 0.0,
+          "boot_mean": 0.031255565229879906,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1300-1600",
+          "point": 9.034809446436093,
+          "ci_lo": 7.605067241596375,
+          "ci_hi": 10.655362959545968,
+          "p": 0.0,
+          "boot_mean": 9.024114461572983,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1300-1600",
+          "point": 12.203271708683474,
+          "ci_lo": 9.88562269409941,
+          "ci_hi": 15.087833370985019,
+          "p": 0.0,
+          "boot_mean": 12.277717336137458,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12829,
+        "n_injected": 609
+      },
+      "1600-1900": {
+        "p_inj": {
+          "name": "p_inj@1600-1900",
+          "point": 0.312874251497006,
+          "ci_lo": 0.27457871359305597,
+          "ci_hi": 0.3513203854925328,
+          "p": 0.0,
+          "boot_mean": 0.31283845932061105,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1600-1900",
+          "point": 0.0353156887755102,
+          "ci_lo": 0.032188404117280425,
+          "ci_hi": 0.038286507817931234,
+          "p": 0.0,
+          "boot_mean": 0.03529404189231974,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1600-1900",
+          "point": 8.859355780538246,
+          "ci_lo": 7.574603243520133,
+          "ci_hi": 10.35842064250049,
+          "p": 0.0,
+          "boot_mean": 8.894559147816082,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1600-1900",
+          "point": 12.440679234450466,
+          "ci_lo": 10.183091485917645,
+          "ci_hi": 15.154286984058833,
+          "p": 0.0,
+          "boot_mean": 12.520998683077604,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 13212,
+        "n_injected": 668
+      },
+      "1900-2200": {
+        "p_inj": {
+          "name": "p_inj@1900-2200",
+          "point": 0.2862129144851658,
+          "ci_lo": 0.24380164630908124,
+          "ci_hi": 0.3327760581629715,
+          "p": 0.0,
+          "boot_mean": 0.2867693398974767,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1900-2200",
+          "point": 0.04696273608984176,
+          "ci_lo": 0.042265342073963964,
+          "ci_hi": 0.051865020967428385,
+          "p": 0.0,
+          "boot_mean": 0.046919675978760136,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1900-2200",
+          "point": 6.094468472569997,
+          "ci_lo": 5.151078417046401,
+          "ci_hi": 7.203854340088037,
+          "p": 0.0,
+          "boot_mean": 6.117620844344678,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1900-2200",
+          "point": 8.145067099818231,
+          "ci_lo": 6.486863555746784,
+          "ci_hi": 10.23187196757671,
+          "p": 0.0,
+          "boot_mean": 8.195354046562596,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12327,
+        "n_injected": 573
+      },
+      "2200-2600": {
+        "p_inj": {
+          "name": "p_inj@2200-2600",
+          "point": 0.32098765432098764,
+          "ci_lo": 0.2866833096200344,
+          "ci_hi": 0.3543388429752066,
+          "p": 0.0,
+          "boot_mean": 0.3208716547419672,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@2200-2600",
+          "point": 0.06263782421505829,
+          "ci_lo": 0.0585745034729112,
+          "ci_hi": 0.06697351006633204,
+          "p": 0.0,
+          "boot_mean": 0.06261265603148887,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@2200-2600",
+          "point": 5.124501981724669,
+          "ci_lo": 4.562695060561213,
+          "ci_hi": 5.720483462065277,
+          "p": 0.0,
+          "boot_mean": 5.121281933939385,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@2200-2600",
+          "point": 7.078014098525006,
+          "ci_lo": 6.021676126234137,
+          "ci_hi": 8.259915521880465,
+          "p": 0.0,
+          "boot_mean": 7.0986661318728785,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 19937,
+        "n_injected": 891
+      }
+    },
+    "0.2": {
+      "pooled": {
+        "p_inj": {
+          "name": "p_inj@pooled",
+          "point": 0.41774383078730903,
+          "ci_lo": 0.39964776953424386,
+          "ci_hi": 0.4376980800304153,
+          "p": 0.0,
+          "boot_mean": 0.4177075580191197,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@pooled",
+          "point": 0.08175498541930543,
+          "ci_lo": 0.07892154775539456,
+          "ci_hi": 0.08477249702302794,
+          "p": 0.0,
+          "boot_mean": 0.08176914054547937,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@pooled",
+          "point": 5.109704669932753,
+          "ci_lo": 4.838233814495806,
+          "ci_hi": 5.39113748770624,
+          "p": 0.0,
+          "boot_mean": 5.109216591107415,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@pooled",
+          "point": 8.05838066328142,
+          "ci_lo": 7.423416489671394,
+          "ci_hi": 8.768031444747162,
+          "p": 0.0,
+          "boot_mean": 8.076784408159853,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 71302,
+        "n_injected": 3404
+      },
+      "1000-1300": {
+        "p_inj": {
+          "name": "p_inj@1000-1300",
+          "point": 0.38461538461538464,
+          "ci_lo": 0.3443094447937172,
+          "ci_hi": 0.42668785139249493,
+          "p": 0.0,
+          "boot_mean": 0.3850295598468774,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1000-1300",
+          "point": 0.05861845305659154,
+          "ci_lo": 0.054492015766400795,
+          "ci_hi": 0.06292821584995752,
+          "p": 0.0,
+          "boot_mean": 0.05865288452472116,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1000-1300",
+          "point": 6.5613363123736566,
+          "ci_lo": 5.765243861286296,
+          "ci_hi": 7.436441524655577,
+          "p": 0.0,
+          "boot_mean": 6.570169830089276,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1000-1300",
+          "point": 10.038033359865809,
+          "ci_lo": 8.265445300730812,
+          "ci_hi": 12.083131348594975,
+          "p": 0.0,
+          "boot_mean": 10.069456302077372,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12997,
+        "n_injected": 663
+      },
+      "1300-1600": {
+        "p_inj": {
+          "name": "p_inj@1300-1600",
+          "point": 0.39408866995073893,
+          "ci_lo": 0.35225272208843644,
+          "ci_hi": 0.4384685430463576,
+          "p": 0.0,
+          "boot_mean": 0.3945331470667843,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1300-1600",
+          "point": 0.06571194762684124,
+          "ci_lo": 0.06098138880672352,
+          "ci_hi": 0.07077466505832948,
+          "p": 0.0,
+          "boot_mean": 0.06568318571491326,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1300-1600",
+          "point": 5.997214877706139,
+          "ci_lo": 5.185375015548186,
+          "ci_hi": 6.827670478212554,
+          "p": 0.0,
+          "boot_mean": 5.987149840170909,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1300-1600",
+          "point": 9.248808283785502,
+          "ci_lo": 7.597759576821976,
+          "ci_hi": 11.311005645670996,
+          "p": 0.0,
+          "boot_mean": 9.296078334025971,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12829,
+        "n_injected": 609
+      },
+      "1600-1900": {
+        "p_inj": {
+          "name": "p_inj@1600-1900",
+          "point": 0.41317365269461076,
+          "ci_lo": 0.37273131447032914,
+          "ci_hi": 0.4531483957219251,
+          "p": 0.0,
+          "boot_mean": 0.413110013769774,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1600-1900",
+          "point": 0.06831951530612244,
+          "ci_lo": 0.06396682661180228,
+          "ci_hi": 0.07262672794044309,
+          "p": 0.0,
+          "boot_mean": 0.06833189303677085,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1600-1900",
+          "point": 6.0476666270725765,
+          "ci_lo": 5.384705367111459,
+          "ci_hi": 6.787363674154325,
+          "p": 0.0,
+          "boot_mean": 6.059422236675406,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1600-1900",
+          "point": 9.601585857272845,
+          "ci_lo": 8.019554102161708,
+          "ci_hi": 11.593793088602588,
+          "p": 0.0,
+          "boot_mean": 9.644628446508799,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 13212,
+        "n_injected": 668
+      },
+      "1900-2200": {
+        "p_inj": {
+          "name": "p_inj@1900-2200",
+          "point": 0.43106457242582896,
+          "ci_lo": 0.3829369186705989,
+          "ci_hi": 0.47811238863930555,
+          "p": 0.0,
+          "boot_mean": 0.4312561287078436,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1900-2200",
+          "point": 0.08626850433894845,
+          "ci_lo": 0.0801739456377135,
+          "ci_hi": 0.09250116503042116,
+          "p": 0.0,
+          "boot_mean": 0.08626830041855676,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1900-2200",
+          "point": 4.996778091018928,
+          "ci_lo": 4.385702834040433,
+          "ci_hi": 5.651956128776099,
+          "p": 0.0,
+          "boot_mean": 4.994931764707257,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1900-2200",
+          "point": 8.025358941594959,
+          "ci_lo": 6.581941961945966,
+          "ci_hi": 9.797024509617911,
+          "p": 0.0,
+          "boot_mean": 8.062320613306365,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12327,
+        "n_injected": 573
+      },
+      "2200-2600": {
+        "p_inj": {
+          "name": "p_inj@2200-2600",
+          "point": 0.45342312008978675,
+          "ci_lo": 0.4137460660094144,
+          "ci_hi": 0.4942511750510687,
+          "p": 0.0,
+          "boot_mean": 0.4534358459850579,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@2200-2600",
+          "point": 0.11309461304210858,
+          "ci_lo": 0.10736122896353228,
+          "ci_hi": 0.11916848826564329,
+          "p": 0.0,
+          "boot_mean": 0.11308867188493506,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@2200-2600",
+          "point": 4.0092371147771955,
+          "ci_lo": 3.6250034716518362,
+          "ci_hi": 4.407840296429297,
+          "p": 0.0,
+          "boot_mean": 4.007163067925718,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@2200-2600",
+          "point": 6.505659591433553,
+          "ci_lo": 5.547228805784865,
+          "ci_hi": 7.653805850892306,
+          "p": 0.0,
+          "boot_mean": 6.526776560274213,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 19937,
+        "n_injected": 891
+      }
+    }
+  },
+  "maia3": {
+    "0.05": {
+      "pooled": {
+        "p_inj": {
+          "name": "p_inj@pooled",
+          "point": 0.1609870740305523,
+          "ci_lo": 0.14688088450542935,
+          "ci_hi": 0.17547651599536546,
+          "p": 0.0,
+          "boot_mean": 0.16095418974656114,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@pooled",
+          "point": 0.008247665616071166,
+          "ci_lo": 0.007513301289563189,
+          "ci_hi": 0.00902578617347783,
+          "p": 0.0,
+          "boot_mean": 0.008253020256867638,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@pooled",
+          "point": 19.519107772368642,
+          "ci_lo": 17.2114911442306,
+          "ci_hi": 21.983888003668223,
+          "p": 0.0,
+          "boot_mean": 19.556308576569986,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@pooled",
+          "point": 23.069077317597174,
+          "ci_lo": 19.905634590774834,
+          "ci_hi": 26.330893045983235,
+          "p": 0.0,
+          "boot_mean": 23.098597995702008,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 71302,
+        "n_injected": 3404
+      },
+      "1000-1300": {
+        "p_inj": {
+          "name": "p_inj@1000-1300",
+          "point": 0.13423831070889894,
+          "ci_lo": 0.10493578255675029,
+          "ci_hi": 0.16405098744410315,
+          "p": 0.0,
+          "boot_mean": 0.1341236179929389,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1000-1300",
+          "point": 0.0035673747365007297,
+          "ci_lo": 0.002550373267128981,
+          "ci_hi": 0.004565714418225811,
+          "p": 0.0,
+          "boot_mean": 0.003555188108633341,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1000-1300",
+          "point": 37.629439188262715,
+          "ci_lo": 26.862036694907584,
+          "ci_hi": 55.61067038421981,
+          "p": 0.0,
+          "boot_mean": 38.574126910711975,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1000-1300",
+          "point": 43.02714622387811,
+          "ci_lo": 29.80181723112733,
+          "ci_hi": 64.48780923428951,
+          "p": 0.0,
+          "boot_mean": 44.17223942976465,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12997,
+        "n_injected": 663
+      },
+      "1300-1600": {
+        "p_inj": {
+          "name": "p_inj@1300-1600",
+          "point": 0.16748768472906403,
+          "ci_lo": 0.1379278237975984,
+          "ci_hi": 0.19927658636897766,
+          "p": 0.0,
+          "boot_mean": 0.1679585195159156,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1300-1600",
+          "point": 0.00425531914893617,
+          "ci_lo": 0.003049641418684882,
+          "ci_hi": 0.005531049972819566,
+          "p": 0.0,
+          "boot_mean": 0.004256588901755558,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1300-1600",
+          "point": 39.35960591133004,
+          "ci_lo": 28.304347813308606,
+          "ci_hi": 56.7192804947111,
+          "p": 0.0,
+          "boot_mean": 39.97110512862367,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1300-1600",
+          "point": 46.8129017124091,
+          "ci_lo": 33.01497138163441,
+          "ci_hi": 66.97129569422248,
+          "p": 0.0,
+          "boot_mean": 48.00612057595209,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12829,
+        "n_injected": 609
+      },
+      "1600-1900": {
+        "p_inj": {
+          "name": "p_inj@1600-1900",
+          "point": 0.18562874251497005,
+          "ci_lo": 0.15691472868217055,
+          "ci_hi": 0.21359399695190787,
+          "p": 0.0,
+          "boot_mean": 0.18523012576435188,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1600-1900",
+          "point": 0.006218112244897959,
+          "ci_lo": 0.004963531651797626,
+          "ci_hi": 0.007508225710389687,
+          "p": 0.0,
+          "boot_mean": 0.006212148217086856,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1600-1900",
+          "point": 29.852909565484413,
+          "ci_lo": 23.134088633691686,
+          "ci_hi": 39.938299135593454,
+          "p": 0.0,
+          "boot_mean": 30.326639008166456,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1600-1900",
+          "point": 36.31168079170396,
+          "ci_lo": 27.364008690339755,
+          "ci_hi": 48.47006666275757,
+          "p": 0.0,
+          "boot_mean": 36.84070181961627,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 13212,
+        "n_injected": 668
+      },
+      "1900-2200": {
+        "p_inj": {
+          "name": "p_inj@1900-2200",
+          "point": 0.14659685863874344,
+          "ci_lo": 0.11293480583350535,
+          "ci_hi": 0.18458781362007168,
+          "p": 0.0,
+          "boot_mean": 0.1472328186724326,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1900-2200",
+          "point": 0.009954058192955589,
+          "ci_lo": 0.008061671033369145,
+          "ci_hi": 0.011904761904761904,
+          "p": 0.0,
+          "boot_mean": 0.009936982153617343,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1900-2200",
+          "point": 14.727345952476842,
+          "ci_lo": 10.87996825016857,
+          "ci_hi": 20.360021823228788,
+          "p": 0.0,
+          "boot_mean": 14.938620975254475,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1900-2200",
+          "point": 17.097233390563538,
+          "ci_lo": 11.993543975304705,
+          "ci_hi": 24.135801235125776,
+          "p": 0.0,
+          "boot_mean": 17.33898085996255,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12327,
+        "n_injected": 573
+      },
+      "2200-2600": {
+        "p_inj": {
+          "name": "p_inj@2200-2600",
+          "point": 0.16722783389450055,
+          "ci_lo": 0.1364223359422035,
+          "ci_hi": 0.1976776130845898,
+          "p": 0.0,
+          "boot_mean": 0.1668955880396404,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@2200-2600",
+          "point": 0.014123700514543737,
+          "ci_lo": 0.012152749648952257,
+          "ci_hi": 0.016045438870655036,
+          "p": 0.0,
+          "boot_mean": 0.014114945085504938,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@2200-2600",
+          "point": 11.840227971578651,
+          "ci_lo": 9.466165482900328,
+          "ci_hi": 14.550371034633278,
+          "p": 0.0,
+          "boot_mean": 11.912101060775157,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@2200-2600",
+          "point": 14.028903756176483,
+          "ci_lo": 10.841851005154421,
+          "ci_hi": 17.80843671001982,
+          "p": 0.0,
+          "boot_mean": 14.107831309553866,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 19937,
+        "n_injected": 891
+      }
+    },
+    "0.1": {
+      "pooled": {
+        "p_inj": {
+          "name": "p_inj@pooled",
+          "point": 0.2608695652173913,
+          "ci_lo": 0.24368369316288144,
+          "ci_hi": 0.27812213176477274,
+          "p": 0.0,
+          "boot_mean": 0.2609251509503525,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@pooled",
+          "point": 0.021090459218239124,
+          "ci_lo": 0.01976034027975411,
+          "ci_hi": 0.02243517883966265,
+          "p": 0.0,
+          "boot_mean": 0.02109054840955021,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@pooled",
+          "point": 12.369079426767064,
+          "ci_lo": 11.348215723775228,
+          "ci_hi": 13.443938512325055,
+          "p": 0.0,
+          "boot_mean": 12.353993242326588,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@pooled",
+          "point": 16.382066216375065,
+          "ci_lo": 14.748220434337622,
+          "ci_hi": 18.14224180923888,
+          "p": 0.0,
+          "boot_mean": 16.431718298964398,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 71302,
+        "n_injected": 3404
+      },
+      "1000-1300": {
+        "p_inj": {
+          "name": "p_inj@1000-1300",
+          "point": 0.21568627450980393,
+          "ci_lo": 0.18352190201870516,
+          "ci_hi": 0.24752743203955035,
+          "p": 0.0,
+          "boot_mean": 0.21592602008456022,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1000-1300",
+          "point": 0.01362088535754824,
+          "ci_lo": 0.01158396468431374,
+          "ci_hi": 0.015759212762240207,
+          "p": 0.0,
+          "boot_mean": 0.013630820128809219,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1000-1300",
+          "point": 15.83496732026144,
+          "ci_lo": 12.780591733019024,
+          "ci_hi": 19.948949059563457,
+          "p": 0.0,
+          "boot_mean": 15.999490401003662,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1000-1300",
+          "point": 19.90659232591351,
+          "ci_lo": 15.748749207802543,
+          "ci_hi": 25.38504491199025,
+          "p": 0.0,
+          "boot_mean": 20.126774706109455,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12997,
+        "n_injected": 663
+      },
+      "1300-1600": {
+        "p_inj": {
+          "name": "p_inj@1300-1600",
+          "point": 0.2627257799671593,
+          "ci_lo": 0.22629648293340843,
+          "ci_hi": 0.3039517025293574,
+          "p": 0.0,
+          "boot_mean": 0.2632806218001761,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1300-1600",
+          "point": 0.014320785597381341,
+          "ci_lo": 0.012009844999027526,
+          "ci_hi": 0.016616230560575696,
+          "p": 0.0,
+          "boot_mean": 0.014290343416900133,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1300-1600",
+          "point": 18.345765892563925,
+          "ci_lo": 14.614067555772738,
+          "ci_hi": 23.006693027248524,
+          "p": 0.0,
+          "boot_mean": 18.444265883876163,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1300-1600",
+          "point": 24.50716370516148,
+          "ci_lo": 18.753110200811214,
+          "ci_hi": 31.80410170934028,
+          "p": 0.0,
+          "boot_mean": 24.770200459203647,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12829,
+        "n_injected": 609
+      },
+      "1600-1900": {
+        "p_inj": {
+          "name": "p_inj@1600-1900",
+          "point": 0.27994011976047906,
+          "ci_lo": 0.24401913875598086,
+          "ci_hi": 0.317214342378816,
+          "p": 0.0,
+          "boot_mean": 0.279623542263034,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1600-1900",
+          "point": 0.017857142857142856,
+          "ci_lo": 0.015619772625327983,
+          "ci_hi": 0.020050171645333993,
+          "p": 0.0,
+          "boot_mean": 0.017838927196605674,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1600-1900",
+          "point": 15.676646706586828,
+          "ci_lo": 13.161606030236454,
+          "ci_hi": 18.916976848569067,
+          "p": 0.0,
+          "boot_mean": 15.772675313446795,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1600-1900",
+          "point": 21.370612437469212,
+          "ci_lo": 17.339694357177258,
+          "ci_hi": 27.100394328234042,
+          "p": 0.0,
+          "boot_mean": 21.61708440647141,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 13212,
+        "n_injected": 668
+      },
+      "1900-2200": {
+        "p_inj": {
+          "name": "p_inj@1900-2200",
+          "point": 0.2530541012216405,
+          "ci_lo": 0.21350045329861916,
+          "ci_hi": 0.29814361624254676,
+          "p": 0.0,
+          "boot_mean": 0.2537443237609956,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1900-2200",
+          "point": 0.021949974476773864,
+          "ci_lo": 0.018927301189527443,
+          "ci_hi": 0.024877893796707466,
+          "p": 0.0,
+          "boot_mean": 0.021898450957796998,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1900-2200",
+          "point": 11.528674053330088,
+          "ci_lo": 9.431338696362976,
+          "ci_hi": 14.211671984848092,
+          "p": 0.0,
+          "boot_mean": 11.575907299045058,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1900-2200",
+          "point": 15.10140181326159,
+          "ci_lo": 11.95041840194707,
+          "ci_hi": 19.35292867401722,
+          "p": 0.0,
+          "boot_mean": 15.264198081283215,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12327,
+        "n_injected": 573
+      },
+      "2200-2600": {
+        "p_inj": {
+          "name": "p_inj@2200-2600",
+          "point": 0.2839506172839506,
+          "ci_lo": 0.24662007190676916,
+          "ci_hi": 0.3225511197014764,
+          "p": 0.0,
+          "boot_mean": 0.2835719373680482,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@2200-2600",
+          "point": 0.03187020896776226,
+          "ci_lo": 0.028686094126296996,
+          "ci_hi": 0.03505482737707992,
+          "p": 0.0,
+          "boot_mean": 0.0318415086987686,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@2200-2600",
+          "point": 8.909593833262146,
+          "ci_lo": 7.668905908303273,
+          "ci_hi": 10.351933097048148,
+          "p": 0.0,
+          "boot_mean": 8.936011474368348,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@2200-2600",
+          "point": 12.050912149424287,
+          "ci_lo": 9.934058368787692,
+          "ci_hi": 14.624903904958952,
+          "p": 0.0,
+          "boot_mean": 12.08694772338535,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 19937,
+        "n_injected": 891
+      }
+    },
+    "0.2": {
+      "pooled": {
+        "p_inj": {
+          "name": "p_inj@pooled",
+          "point": 0.39512338425381904,
+          "ci_lo": 0.37694491882654263,
+          "ci_hi": 0.4139410293399507,
+          "p": 0.0,
+          "boot_mean": 0.395264913773271,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@pooled",
+          "point": 0.04920616218445315,
+          "ci_lo": 0.04711519773956046,
+          "ci_hi": 0.05145484850623609,
+          "p": 0.0,
+          "boot_mean": 0.04921892257658986,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@pooled",
+          "point": 8.029957361288778,
+          "ci_lo": 7.536737507300345,
+          "ci_hi": 8.528924778624289,
+          "p": 0.0,
+          "boot_mean": 8.028261730972309,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@pooled",
+          "point": 12.621970019046925,
+          "ci_lo": 11.582904348082286,
+          "ci_hi": 13.735205950633086,
+          "p": 0.0,
+          "boot_mean": 12.657448148421421,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 71302,
+        "n_injected": 3404
+      },
+      "1000-1300": {
+        "p_inj": {
+          "name": "p_inj@1000-1300",
+          "point": 0.363499245852187,
+          "ci_lo": 0.3223480598612214,
+          "ci_hi": 0.4060619293370385,
+          "p": 0.0,
+          "boot_mean": 0.36395978879370866,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1000-1300",
+          "point": 0.035592670666450464,
+          "ci_lo": 0.032329591964982154,
+          "ci_hi": 0.039373892586065586,
+          "p": 0.0,
+          "boot_mean": 0.035668928738604395,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1000-1300",
+          "point": 10.212755577086273,
+          "ci_lo": 8.704269955235905,
+          "ci_hi": 11.886310416441903,
+          "p": 0.0,
+          "boot_mean": 10.239988102081764,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1000-1300",
+          "point": 15.470852434517438,
+          "ci_lo": 12.54651504224481,
+          "ci_hi": 19.016260311564242,
+          "p": 0.0,
+          "boot_mean": 15.570544929796837,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12997,
+        "n_injected": 663
+      },
+      "1300-1600": {
+        "p_inj": {
+          "name": "p_inj@1300-1600",
+          "point": 0.39408866995073893,
+          "ci_lo": 0.351612333295338,
+          "ci_hi": 0.43598843163514506,
+          "p": 0.0,
+          "boot_mean": 0.39413148296885925,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1300-1600",
+          "point": 0.03723404255319149,
+          "ci_lo": 0.0335981367269824,
+          "ci_hi": 0.0408216763096301,
+          "p": 0.0,
+          "boot_mean": 0.037184351420882424,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1300-1600",
+          "point": 10.584095707248418,
+          "ci_lo": 9.070661588859824,
+          "ci_hi": 12.267973208669126,
+          "p": 0.0,
+          "boot_mean": 10.584390966201546,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1300-1600",
+          "point": 16.812126334427067,
+          "ci_lo": 13.678660690992814,
+          "ci_hi": 20.833634889537596,
+          "p": 0.0,
+          "boot_mean": 16.960220839196218,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12829,
+        "n_injected": 609
+      },
+      "1600-1900": {
+        "p_inj": {
+          "name": "p_inj@1600-1900",
+          "point": 0.3997005988023952,
+          "ci_lo": 0.3629029507547419,
+          "ci_hi": 0.4377602979176166,
+          "p": 0.0,
+          "boot_mean": 0.39965414195319426,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1600-1900",
+          "point": 0.044642857142857144,
+          "ci_lo": 0.04086415170274999,
+          "ci_hi": 0.04862743661517616,
+          "p": 0.0,
+          "boot_mean": 0.04469369163488659,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1600-1900",
+          "point": 8.953293413173652,
+          "ci_lo": 7.913183739289439,
+          "ci_hi": 10.171193841640742,
+          "p": 0.0,
+          "boot_mean": 8.975701541404716,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1600-1900",
+          "point": 14.245658841787543,
+          "ci_lo": 12.000062866127346,
+          "ci_hi": 17.23853801670941,
+          "p": 0.0,
+          "boot_mean": 14.37229379600026,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 13212,
+        "n_injected": 668
+      },
+      "1900-2200": {
+        "p_inj": {
+          "name": "p_inj@1900-2200",
+          "point": 0.39092495636998253,
+          "ci_lo": 0.3457327291381669,
+          "ci_hi": 0.4355192459241216,
+          "p": 0.0,
+          "boot_mean": 0.39056247338338695,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@1900-2200",
+          "point": 0.05121660711247235,
+          "ci_lo": 0.046409378162808664,
+          "ci_hi": 0.056324064906043685,
+          "p": 0.0,
+          "boot_mean": 0.05121083475475607,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@1900-2200",
+          "point": 7.632777304273713,
+          "ci_lo": 6.489203658159317,
+          "ci_hi": 8.84279245122257,
+          "p": 0.0,
+          "boot_mean": 7.647033535954403,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@1900-2200",
+          "point": 11.890068206507221,
+          "ci_lo": 9.615868204436074,
+          "ci_hi": 14.590383326635058,
+          "p": 0.0,
+          "boot_mean": 11.973726034001626,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 12327,
+        "n_injected": 573
+      },
+      "2200-2600": {
+        "p_inj": {
+          "name": "p_inj@2200-2600",
+          "point": 0.4186307519640853,
+          "ci_lo": 0.38169805148336705,
+          "ci_hi": 0.4550900192014043,
+          "p": 0.0,
+          "boot_mean": 0.4186620590633007,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "p_clean": {
+          "name": "p_clean@2200-2600",
+          "point": 0.06746823479995799,
+          "ci_lo": 0.06270139851650017,
+          "ci_hi": 0.07207360117743268,
+          "p": 0.0,
+          "boot_mean": 0.0674764311780577,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "lift": {
+          "name": "lift@2200-2600",
+          "point": 6.204857044286357,
+          "ci_lo": 5.568903110964728,
+          "ci_hi": 6.8940475612474525,
+          "p": 0.0,
+          "boot_mean": 6.2112173486851034,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "odds_ratio": {
+          "name": "odds_ratio@2200-2600",
+          "point": 9.952894592043064,
+          "ci_lo": 8.425616318703495,
+          "ci_hi": 11.632034153292059,
+          "p": 0.0,
+          "boot_mean": 9.994803136642291,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "n_moves": 19937,
+        "n_injected": 891
+      }
+    }
+  },
+  "_source_file": "FINAL_conjunction.json"
+}

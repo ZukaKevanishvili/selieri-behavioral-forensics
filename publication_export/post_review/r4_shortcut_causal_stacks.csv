@@ -1,0 +1,7 @@
+aggregation,stack,n_cols,n_units,n_positive,auc,ci_lo,ci_hi
+example_level,clean,106,297,69,0.918192,0.881264,0.949307
+example_level,clean+maia1_all,141,297,69,0.748347,0.690856,0.804938
+example_level,clean+maia1_nonleaking,115,297,69,0.91476,0.874293,0.948158
+move_level,clean,106,10695,497,0.938022,0.923533,0.951302
+move_level,clean+maia1_all,141,10695,497,0.912683,0.898492,0.92586
+move_level,clean+maia1_nonleaking,115,10695,497,0.927745,0.90986,0.943329

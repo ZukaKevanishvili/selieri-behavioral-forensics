@@ -1,0 +1,8 @@
+[
+  "Q1: per-ply scores are SAVED MODEL PREDICTIONS from the frozen run. Six stacks were retained. The Irwin baseline and Irwin+sharpness stacks from the ablation ladder were NOT retained as per-ply predictions (ablation.py saved aggregates only); their frozen aggregate metrics are in ablation_aggregates.json.",
+  "Q2 transfer: per-ply predictions were NOT retained by the frozen run. Only the by-band aggregate (AUC + player-clustered CI per arm per band, with IN/OUT generator-support flags) exists. Regenerating raw predictions would require retraining four models, which the freeze forbids.",
+  "Q2 attribution: per-example DOMAIN/CHEAT scores were NOT retained. The frozen aggregate (per-family DOMAIN AUC, CHEAT AUC with clustered CI, and D-C) is exported.",
+  "Maia-1 shortcut: per-ply predictions NOT retained; frozen aggregates exported. Degenerate-value rates recomputed as a DETERMINISTIC READ of the frozen feature files (no model, no randomness, no training).",
+  "Sanctioned validation: per-example detector scores were NOT retained. The evaluation STRUCTURE (account, game, side, label, same-game pair id) is exported as a deterministic read of frozen labels and PGN headers, together with the frozen aggregate results (account-clustered AUC, paired within-game statistics, score means and sds per arm).",
+  "Conjunction: exported as a DETERMINISTIC READ of the frozen feature files. No model is involved \u2014 these are the raw inputs to the descriptive zone analysis (Stockfish depth-20 top-1 flag and the human-model probability at the probe nearest the player rating)."
+]

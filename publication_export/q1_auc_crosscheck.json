@@ -1,0 +1,32 @@
+{
+  "stockfish_all_depths_plus_maia2_plus_maia3": {
+    "auc_from_export": 0.96084,
+    "auc_in_FINAL_RESULTS": 0.96084,
+    "match": true
+  },
+  "maia2_only": {
+    "auc_from_export": 0.840994,
+    "auc_in_FINAL_RESULTS": 0.840994,
+    "match": true
+  },
+  "maia3_only": {
+    "auc_from_export": 0.843169,
+    "auc_in_FINAL_RESULTS": 0.843169,
+    "match": true
+  },
+  "stockfish_all_depths": {
+    "auc_from_export": 0.952607,
+    "auc_in_FINAL_RESULTS": 0.952607,
+    "match": true
+  },
+  "stockfish_all_depths_plus_maia2": {
+    "auc_from_export": 0.968127,
+    "auc_in_FINAL_RESULTS": 0.968127,
+    "match": true
+  },
+  "stockfish_all_depths_plus_maia3": {
+    "auc_from_export": 0.965824,
+    "auc_in_FINAL_RESULTS": 0.965824,
+    "match": true
+  }
+}

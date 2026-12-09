@@ -1,0 +1,18 @@
+{
+  "r1_architecture_per_ply_predictions.csv": "a4bb500979bfc95254ccded49f8367ce49f9847cdf7c57b6ea99ca954e63fd24",
+  "r1_architecture_roc_points.csv": "fbb790fc0eb252f1c0ccbf0c779858e8da71435420ae6c59d1c7debdcc3ff1ef",
+  "r1_architecture_summary.json": "d98cfe1e7f8efbcb2e21cc0aca831f7e69bed010fe8a132e692bfd73f4bed01f",
+  "r2_noninferiority.csv": "7b5b1573f0dfd0d4802f218842c9a0ffab63e4fa7c3ca37dce3afbe8aa9abd26",
+  "r2_noninferiority.json": "f2abaeb35ccc90c9ca70fe2d396ef3e4a074a87250732da558ba1f6346d9ee69",
+  "r3_attribution_domain_cheat.csv": "5cb1ed01f76b98b4bc647f1602ea9b7351c556e297272b622c5558fdcb2be155",
+  "r3_attribution_domain_cheat.json": "4aae09119f3e0ee721ceda530e0a990cb3f265ba3a48db87fc5b235c1314f479",
+  "r4_shortcut_causal_stacks.csv": "29ec7c512c4340d9a33b9507cc50d299d8840519c57f1f49e57200caa264c621",
+  "r4_shortcut_causal_contrasts.csv": "0a78f6baf9651d1aac98624e7d6ece7a5e05cf84d93b54f47b51e39d6cebe77f",
+  "r4_shortcut_causal.json": "2072d8dc364edd1f4d1718f605bfe0c3fea3db1c4ca9647d76c26ce849ba9f96",
+  "r5_dose_response.csv": "b46bfd3cd7b8422c585342e2e6aa759bafe1f4e84c788aedfc8f3d72132cc4e3",
+  "r5_dose_response.json": "6f0f064534f0c783f64dad2d9e083f274c40191f6a9bf10f93d21f994c9900b1",
+  "r6_confusion_at_1pct_fpr.csv": "a08643176516157ba750df243b7364269b11f1a8a490fe15ef251ef6d2a2ed7f",
+  "r6_maia2_delta_groups.csv": "d869bf7db62a305d10182c6e764dc6b0eed65804e83fb52dd10b1892f2d00757",
+  "r6_by_band_at_1pct_fpr.csv": "45d944b42827da4d718bc53153527de11f82efea92a3e36ff0f5a98428405e13",
+  "r6_error_analysis.json": "4b75f47ad6e219d0677e73b2bc3f78460079cc7b90481baa432822fbd2225ab5"
+}

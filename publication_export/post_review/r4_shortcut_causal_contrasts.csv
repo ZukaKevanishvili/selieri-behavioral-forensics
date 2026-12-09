@@ -1,0 +1,13 @@
+aggregation,contrast,value,ci_lo,ci_hi,p
+example_level,clean+maia1_all - clean,-0.169845,-0.231619,-0.107327,0.0
+example_level,clean+maia1_nonleaking - clean,-0.003432,-0.023514,0.016372,0.723
+example_level,clean+maia1_nonleaking - clean+maia1_all,0.166412,0.1062,0.227945,0.0
+example_level,RECOVERY collapse,-0.169845,,,
+example_level,RECOVERY recovered,0.166412,,,
+example_level,RECOVERY fraction,0.97979,,,
+move_level,clean+maia1_all - clean,-0.025339,-0.03264,-0.01735,0.0
+move_level,clean+maia1_nonleaking - clean,-0.010277,-0.015884,-0.005339,0.0
+move_level,clean+maia1_nonleaking - clean+maia1_all,0.015062,0.006568,0.022746,0.0
+move_level,RECOVERY collapse,-0.025339,,,
+move_level,RECOVERY recovered,0.015062,,,
+move_level,RECOVERY fraction,0.59442,,,

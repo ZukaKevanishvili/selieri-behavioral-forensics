@@ -1,0 +1,133 @@
+{
+  "policy": "leela t1-256x10-distilled, 400 nodes, top-1, Leela criticality, 20%",
+  "n_games": 278,
+  "n_sides": 297,
+  "n_cheat_sides": 131,
+  "n_plies": 10695,
+  "n_injected": 968,
+  "n_players": 200,
+  "auc": {
+    "sf": {
+      "name": "sf",
+      "point": 0.8962265934388984,
+      "ci_lo": 0.8796235175249638,
+      "ci_hi": 0.9130306193768696,
+      "null": 0.5,
+      "p": 0.0,
+      "boot_mean": 0.8967445049281811,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0
+    },
+    "sf+maia2": {
+      "name": "sf+maia2",
+      "point": 0.9196098956045496,
+      "ci_lo": 0.9010160084360531,
+      "ci_hi": 0.9368389546050137,
+      "null": 0.5,
+      "p": 0.0,
+      "boot_mean": 0.9202324759251853,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0
+    },
+    "sf+maia3": {
+      "name": "sf+maia3",
+      "point": 0.9167706061427381,
+      "ci_lo": 0.8967959034811043,
+      "ci_hi": 0.9354392651720435,
+      "null": 0.5,
+      "p": 0.0,
+      "boot_mean": 0.9175079327482502,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0
+    }
+  },
+  "delta": {
+    "sf+maia2": {
+      "name": "sf+maia2 - sf (Leela policy)",
+      "point": 0.02338330216565121,
+      "ci_lo": 0.009533000091734491,
+      "ci_hi": 0.03749756856883739,
+      "null": 0.0,
+      "p": 0.001,
+      "boot_mean": 0.02368186597703716,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0
+    },
+    "tpr1_sf+maia2": {
+      "name": "TPR gain sf+maia2",
+      "point": 0.1384297520661157,
+      "ci_lo": 0.09681218443065637,
+      "ci_hi": 0.18231634403989488,
+      "null": 0.0,
+      "p": 0.0,
+      "boot_mean": 0.13804359752822404,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0
+    },
+    "sf+maia3": {
+      "name": "sf+maia3 - sf (Leela policy)",
+      "point": 0.020544012703839654,
+      "ci_lo": 0.004375640905604383,
+      "ci_hi": 0.036759484370745846,
+      "null": 0.0,
+      "p": 0.017,
+      "boot_mean": 0.02094946365268605,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0
+    },
+    "tpr1_sf+maia3": {
+      "name": "TPR gain sf+maia3",
+      "point": 0.22417355371900824,
+      "ci_lo": 0.18012163830378555,
+      "ci_hi": 0.2666740088105726,
+      "null": 0.0,
+      "p": 0.0,
+      "boot_mean": 0.22344026129953404,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0
+    }
+  },
+  "tpr_at_val_fixed_1pct": {
+    "sf": {
+      "tp": 166,
+      "fp": 121,
+      "P": 968,
+      "N": 9727,
+      "tpr": 0.17148760330578514,
+      "fpr": 0.012439601110311505,
+      "precision": 0.578397212543554
+    },
+    "sf+maia2": {
+      "tp": 300,
+      "fp": 117,
+      "P": 968,
+      "N": 9727,
+      "tpr": 0.30991735537190085,
+      "fpr": 0.012028374627326,
+      "precision": 0.7194244604316546
+    },
+    "sf+maia3": {
+      "tp": 383,
+      "fp": 196,
+      "P": 968,
+      "N": 9727,
+      "tpr": 0.3956611570247934,
+      "fpr": 0.02015009766628971,
+      "precision": 0.6614853195164075
+    }
+  }
+}

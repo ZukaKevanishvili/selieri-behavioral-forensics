@@ -1,0 +1,210 @@
+{
+  "stack": "clean",
+  "n_val": 298,
+  "n_val_positive": 162,
+  "n_val_accounts": 211,
+  "label_strength": "WEAK account-level external validation, not per-move ground truth",
+  "arms": {
+    "synthetic": {
+      "n_train": 1400,
+      "auc": {
+        "name": "synthetic->validation",
+        "point": 0.5730301379811185,
+        "ci_lo": 0.49694706102780095,
+        "ci_hi": 0.648874514507146,
+        "null": 0.5,
+        "p": 0.066,
+        "boot_mean": 0.5743517745272557,
+        "n_reps": 2000,
+        "n_usable": 2000,
+        "n_degenerate": 0,
+        "usable_frac": 1.0
+      },
+      "fpr@90": 0.8970588235294118,
+      "score_mean_positive": 0.7249121976102465,
+      "score_mean_negative": 0.7158613680870289,
+      "score_sd_positive": 0.3920148155610766,
+      "score_sd_negative": 0.38707241763624883,
+      "paired": {
+        "n_pairs": 136,
+        "frac_sanctioned_scored_higher": {
+          "name": "paired_frac",
+          "point": 0.5588235294117647,
+          "ci_lo": 0.47058823529411764,
+          "ci_hi": 0.6397058823529411,
+          "null": 0.5,
+          "p": 0.1865,
+          "boot_mean": 0.558139705882353,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "mean_score_difference": {
+          "name": "paired_mean_diff",
+          "point": -0.0008577458134627102,
+          "ci_lo": -0.06634474085117716,
+          "ci_hi": 0.06237879041288498,
+          "null": 0.0,
+          "p": 0.981,
+          "boot_mean": -0.001113566887227324,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        }
+      }
+    },
+    "synthetic_matched": {
+      "n_train": 840,
+      "auc": {
+        "name": "synthetic_matched->validation",
+        "point": 0.5703522149600581,
+        "ci_lo": 0.49776304713804714,
+        "ci_hi": 0.6420901509968024,
+        "null": 0.5,
+        "p": 0.054,
+        "boot_mean": 0.5711326597171407,
+        "n_reps": 2000,
+        "n_usable": 2000,
+        "n_degenerate": 0,
+        "usable_frac": 1.0
+      },
+      "fpr@90": 0.8970588235294118,
+      "score_mean_positive": 0.6135224259298652,
+      "score_mean_negative": 0.554999406506777,
+      "score_sd_positive": 0.4067668331422692,
+      "score_sd_negative": 0.37665377990047966,
+      "paired": {
+        "n_pairs": 136,
+        "frac_sanctioned_scored_higher": {
+          "name": "paired_frac",
+          "point": 0.5882352941176471,
+          "ci_lo": 0.5,
+          "ci_hi": 0.6691176470588235,
+          "null": 0.5,
+          "p": 0.041,
+          "boot_mean": 0.5873272058823529,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "mean_score_difference": {
+          "name": "paired_mean_diff",
+          "point": 0.05118658005195873,
+          "ci_lo": -0.029811152182946016,
+          "ci_hi": 0.13153704274041755,
+          "null": 0.0,
+          "p": 0.21,
+          "boot_mean": 0.052118121865228156,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        }
+      }
+    },
+    "hybrid": {
+      "n_train": 1400,
+      "auc": {
+        "name": "hybrid->validation",
+        "point": 0.648602033405955,
+        "ci_lo": 0.5838984686400531,
+        "ci_hi": 0.7134505705702102,
+        "null": 0.5,
+        "p": 0.0,
+        "boot_mean": 0.6493615009935207,
+        "n_reps": 2000,
+        "n_usable": 2000,
+        "n_degenerate": 0,
+        "usable_frac": 1.0
+      },
+      "fpr@90": 0.8235294117647058,
+      "score_mean_positive": 0.5182189441359626,
+      "score_mean_negative": 0.2911677734376224,
+      "score_sd_positive": 0.4329899031879309,
+      "score_sd_negative": 0.37815330248983453,
+      "paired": {
+        "n_pairs": 136,
+        "frac_sanctioned_scored_higher": {
+          "name": "paired_frac",
+          "point": 0.6323529411764706,
+          "ci_lo": 0.5514705882352942,
+          "ci_hi": 0.7132352941176471,
+          "null": 0.5,
+          "p": 0.0005,
+          "boot_mean": 0.6325441176470588,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "mean_score_difference": {
+          "name": "paired_mean_diff",
+          "point": 0.23387322606037084,
+          "ci_lo": 0.10853558154343969,
+          "ci_hi": 0.3593954886584479,
+          "null": 0.0,
+          "p": 0.001,
+          "boot_mean": 0.23418478209437246,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        }
+      }
+    },
+    "synthetic+hybrid": {
+      "n_train": 2800,
+      "auc": {
+        "name": "synthetic+hybrid->validation",
+        "point": 0.5725762527233116,
+        "ci_lo": 0.5028631145813922,
+        "ci_hi": 0.6426006502396543,
+        "null": 0.5,
+        "p": 0.042,
+        "boot_mean": 0.573689016942215,
+        "n_reps": 2000,
+        "n_usable": 2000,
+        "n_degenerate": 0,
+        "usable_frac": 1.0
+      },
+      "fpr@90": 0.8382352941176471,
+      "score_mean_positive": 0.6132519033736149,
+      "score_mean_negative": 0.5436370547389137,
+      "score_sd_positive": 0.41055773000251566,
+      "score_sd_negative": 0.39902198774522174,
+      "paired": {
+        "n_pairs": 136,
+        "frac_sanctioned_scored_higher": {
+          "name": "paired_frac",
+          "point": 0.6029411764705882,
+          "ci_lo": 0.5147058823529411,
+          "ci_hi": 0.6764705882352942,
+          "null": 0.5,
+          "p": 0.017,
+          "boot_mean": 0.6017757352941177,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        },
+        "mean_score_difference": {
+          "name": "paired_mean_diff",
+          "point": 0.07081045070598002,
+          "ci_lo": -0.02754914736306915,
+          "ci_hi": 0.1708973756771057,
+          "null": 0.0,
+          "p": 0.157,
+          "boot_mean": 0.07208774248369278,
+          "n_reps": 2000,
+          "n_usable": 2000,
+          "n_degenerate": 0,
+          "usable_frac": 1.0
+        }
+      }
+    }
+  },
+  "_source_file": "FINAL_pergame.json"
+}

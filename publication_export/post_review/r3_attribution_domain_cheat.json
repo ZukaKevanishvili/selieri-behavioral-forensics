@@ -1,0 +1,99 @@
+{
+  "kind": "frozen aggregate",
+  "method": "joint clustered bootstrap over the union of groups; the DOMAIN and CHEAT tasks share real games and are NOT independent, so bootstrapping separately and subtracting would be invalid",
+  "clustering_unit": "player (union of real players and synthetic game groups)",
+  "families": {
+    "sf": {
+      "name": "D-C[sf]",
+      "point": -0.041830132953303845,
+      "ci_lo": -0.0753765179125768,
+      "ci_hi": -0.012309045268807725,
+      "null": 0.0,
+      "p": 0.004,
+      "boot_mean": -0.04242476905622589,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0,
+      "domain_auc": 0.910776662950576,
+      "domain_ci": [
+        0.879363114224983,
+        0.9373564846993961
+      ],
+      "cheat_auc": 0.9526067959038799,
+      "cheat_ci": [
+        0.9401757339634903,
+        0.9639267831310684
+      ]
+    },
+    "maia2": {
+      "name": "D-C[maia2]",
+      "point": 0.11972732320866797,
+      "ci_lo": 0.08726918034822394,
+      "ci_hi": 0.1534120980753859,
+      "null": 0.0,
+      "p": 0.0,
+      "boot_mean": 0.11913031849772565,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0,
+      "domain_auc": 0.9607209215904868,
+      "domain_ci": [
+        0.9418525528881418,
+        0.9758231426148637
+      ],
+      "cheat_auc": 0.8409935983818189,
+      "cheat_ci": [
+        0.8121088816770483,
+        0.8678281298362281
+      ]
+    },
+    "maia3": {
+      "name": "D-C[maia3]",
+      "point": 0.11606584413523846,
+      "ci_lo": 0.07774489611060068,
+      "ci_hi": 0.15646003423075247,
+      "null": 0.0,
+      "p": 0.0,
+      "boot_mean": 0.11573568916877537,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0,
+      "domain_auc": 0.9592344853214418,
+      "domain_ci": [
+        0.9394493157883044,
+        0.975720569055025
+      ],
+      "cheat_auc": 0.8431686411862034,
+      "cheat_ci": [
+        0.8062639266486786,
+        0.8751732542488561
+      ]
+    },
+    "clean": {
+      "name": "D-C[clean]",
+      "point": 0.00987705181046905,
+      "ci_lo": -0.009564271290480274,
+      "ci_hi": 0.028826724094512778,
+      "null": 0.0,
+      "p": 0.335,
+      "boot_mean": 0.009770402997485923,
+      "n_reps": 2000,
+      "n_usable": 2000,
+      "n_degenerate": 0,
+      "usable_frac": 1.0,
+      "domain_auc": 0.9707172054998143,
+      "domain_ci": [
+        0.9541610918944212,
+        0.9843585171282001
+      ],
+      "cheat_auc": 0.9608401536893453,
+      "cheat_ci": [
+        0.9492246211195938,
+        0.9708850396668713
+      ]
+    }
+  }
+}
